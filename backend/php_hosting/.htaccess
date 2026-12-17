@@ -1,0 +1,5 @@
+DirectoryIndex api.php
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(health|model/latest|history|history/sync|snake-info|predict)/?$ api.php [QSA,L]
+</IfModule>

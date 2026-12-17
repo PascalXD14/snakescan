@@ -1,0 +1,23 @@
+{
+  "Venomous": {
+    "label": "Venomous",
+    "tingkat_risiko": "Tinggi (Berbisa)",
+    "rekomendasi": [
+      "Segera menjauh ke jarak yang aman dan jangan mencoba menangkap, memukul, atau menyentuh ular.",
+      "Jaga korban tetap tenang serta batasi pergerakan bagian tubuh yang terkena gigitan.",
+      "Segera hubungi layanan darurat atau bawa ke fasilitas kesehatan terdekat yang memiliki penanganan gigitan ular berbisa.",
+      "Hindari tindakan berisiko seperti menyayat luka, menghisap bisa dengan mulut, atau mengikat terlalu kencang hingga menghambat aliran darah."
+    ],
+    "catatan_keselamatan": "Identifikasi berbasis citra bersifat pendukung informasi; utamakan keselamatan diri dan pertolongan medis profesional."
+  },
+  "Non Venomous": {
+    "label": "Non Venomous",
+    "tingkat_risiko": "Rendah–Sedang (Tidak Berbisa)",
+    "rekomendasi": [
+      "Tetap jaga jarak aman dan beri ruang agar ular dapat bergerak menjauh tanpa merasa terancam.",
+      "Jangan memegang atau memprovokasi ular secara langsung karena gigitan ular tidak berbisa tetap dapat menimbulkan luka atau infeksi.",
+      "Jika terjadi gigitan atau goresan, bersihkan luka dengan air mengalir dan sabun serta periksa ke tenaga medis bila diperlukan."
+    ],
+    "catatan_keselamatan": "Meski tergolong tidak berbisa, hindari kontak langsung dan tetap utamakan kehati-hatian."
+  }
+}
