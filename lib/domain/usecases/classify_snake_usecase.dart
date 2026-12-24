@@ -4,9 +4,7 @@ import '../repositories/scan_repository.dart';
 
 class ClassifySnakeUseCase {
   final ScanRepository repository;
-
   ClassifySnakeUseCase(this.repository);
-
   Future<Result<PredictionResult>> call(
     String imagePath, {
     bool isAsset = false,
